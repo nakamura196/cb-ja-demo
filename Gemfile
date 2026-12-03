@@ -28,4 +28,4 @@ group :jekyll_plugins do
 end
 
 # modern / museum looks and the light/dark switch (see the theme's README)
-gem 'cb-museum-theme', git: 'https://github.com/nakamura196/cb-museum-theme.git', ref: 'bd62b740c4b6f713606ba5b73e1a09fec0585515'
+gem 'cb-museum-theme', git: 'https://github.com/nakamura196/cb-museum-theme.git', ref: '30850aeeace1b29ecf64d9aa5a7d20898fc79618'
