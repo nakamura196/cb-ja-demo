@@ -10,12 +10,11 @@
     The color theme options can be set in "theme.yml"
 
 {%- endcomment -%}
-{%- assign style = site.data.theme.theme-style | default: "modern" -%}
 {%- comment -%} the modern bar also holds the site name, so it folds into the menu button below 1200px, not 992px {%- endcomment -%}
-{%- if style == "modern" %}{% assign bp = "xl" %}{% else %}{% assign bp = "lg" %}{% endif -%}
+{%- assign bp = "xl" -%}
 <nav class="navbar navbar-expand-{{ bp }} {{ site.data.theme.navbar-background | default: 'bg-black' }}"{% unless site.data.theme.color-mode-toggle %} data-bs-theme="{{ site.data.theme.navbar-color | default: 'dark' }}"{% endunless %}>
     <div class="container">
-        {% if style == "modern" %}<a class="navbar-brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>{% endif %}
+        <a class="navbar-brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#page-nav" aria-controls="page-nav" aria-expanded="false" aria-label="{{ t.toggle_navigation | default: "Toggle navigation" }}">
             <span class="navbar-toggler-icon"></span>
         </button>
