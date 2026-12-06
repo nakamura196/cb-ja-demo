@@ -6,7 +6,6 @@
 ##########
 # LOOK
 #
-theme-style: modern # modern (white, navy, one-row header) / museum (warm paper, serif headings, title banner above the menu)
 color-mode-toggle: true # true / false, light/dark switch at the right end of the menu; follows the OS setting until a visitor picks one
 
 ##########
