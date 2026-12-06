@@ -224,14 +224,13 @@ EOF
     echo "    Updated _layouts/default.html (included museum-header.html)"
   fi
 
-  if [[ -f "_data/theme.yml" ]] && ! grep -q "^theme-style:" _data/theme.yml; then
+  if [[ -f "_data/theme.yml" ]] && ! grep -q "^color-mode-toggle:" _data/theme.yml; then
     cat >> _data/theme.yml <<'EOF'
 
 # Museum Theme (museum-theme_cb-add-on)
-theme-style: modern
 color-mode-toggle: true
 EOF
-    echo "    Updated _data/theme.yml (theme-style: modern, color-mode-toggle: true)"
+    echo "    Updated _data/theme.yml (color-mode-toggle: true)"
   fi
 }
 
